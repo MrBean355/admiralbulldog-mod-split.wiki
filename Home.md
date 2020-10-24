@@ -1,7 +1,7 @@
 ## 👋 Welcome
 Welcome to my [AdmiralBulldog](https://www.twitch.tv/admiralbulldog) mod for Dota 2!
 
-The mods will modify some thing inside Dota 2, similar to what's seen on AdmiralBulldog's streams.
+The mods will modify various things inside Dota 2, similar to what's seen on AdmiralBulldog's streams.
 
 ## 📝 Contents
 There are a few different mods that can be installed:
