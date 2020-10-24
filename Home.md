@@ -1,5 +1,5 @@
 ## 👋 Welcome
-Welcome to my AdmiralBulldog mod for Dota 2!
+Welcome to my [AdmiralBulldog](https://www.twitch.tv/admiralbulldog) mod for Dota 2!
 
 The mods will modify some thing inside Dota 2, similar to what's seen on AdmiralBulldog's streams.
 
