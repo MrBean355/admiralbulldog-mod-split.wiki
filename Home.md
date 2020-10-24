@@ -11,5 +11,5 @@ There are a few different mods that can be installed:
 - [Twitch emotes](https://github.com/MrBean355/admiralbulldog-mod-split/wiki/Content:-Twitch-Emotes)
 - [YEP ping effect](https://github.com/MrBean355/admiralbulldog-mod-split/wiki/Content:-YEP-Ping-Effect)
 
-## Installation
+## 🖥️ Installation
 These mods can be installed through my desktop app. [Instructions](https://github.com/MrBean355/admiralbulldog-sounds/wiki/Installation). [More info](https://github.com/MrBean355/admiralbulldog-sounds/wiki).
