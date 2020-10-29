@@ -49,8 +49,8 @@ Some abilities have different sounds. Click the links for previews!
 ### Enchanted Mango
 ![Preview](https://i.imgur.com/fpvtuIa.png)
 
-### Hand of Midas
-![Preview](https://i.imgur.com/oBSdvKP.png)
+### Diffusal Blade
+![Preview](https://i.imgur.com/F711RNy.png)
 
 ### Mango Tree
 Thanks [u/kekwatcher2121](https://www.reddit.com/r/AdmiralBulldog/comments/fww98q/fatmangotree/)!
